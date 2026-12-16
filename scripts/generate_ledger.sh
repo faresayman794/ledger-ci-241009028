@@ -101,4 +101,3 @@ for cat_name in "${sorted_categories[@]}"; do
   printf -- '-%s: %d transactions ($%d approved, %d issues) [%s]\n' \
     "$cat_name" "${cat_counts[idx]}" "${cat_approved[idx]}" "${cat_issues[idx]}" "$tag"
 done
-CARD_NUMBER=4111-2222-3333-4444n
